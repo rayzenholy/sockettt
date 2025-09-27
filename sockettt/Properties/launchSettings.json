@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "sockettt": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
